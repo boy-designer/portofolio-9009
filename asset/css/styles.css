@@ -1,0 +1,200 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.center-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: gray;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+.content {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.data{
+    color: white;
+    border-radius: 20px;
+    background-color: gray;
+    margin: 30px;
+    padding: 30px;
+    box-shadow: 2px 2px 2px 2px black;
+}
+
+.sosmed {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.sosmed-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.sosmed-card:hover {
+    transform: translateY(-5px);
+}
+
+.sosmed-card img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.sosmed-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    background-color: purple;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.sosmed-card2 {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.sosmed-card2:hover {
+    transform: translateY(-5px);
+}
+
+.sosmed-card2 a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.sosmed-card2 img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.wa {
+    text-align: center;
+    margin-top: 40px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wa img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+.wa a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .center-page {
+        flex-direction: column;
+        padding: 20px;
+        height: auto;
+    }
+
+    .card {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .content {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    .data {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+
+    .sosmed {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .sosmed-card,
+    .sosmed-card2 {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .wa {
+        width: 90%;
+        margin: 30px auto;
+    }
+}
